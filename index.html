@@ -1,0 +1,52 @@
+class PluemProfile:
+    def __init__(self):
+        # --- ข้อมูลส่วนตัว ---
+        self.name = "ปลื้ม (Eric / 李阳)"
+        self.student_id = "6757100134"
+        self.education = {
+            "สถาบัน": "สถาบันการจัดการปัญญาภิวัฒน์ (PIM)",
+            "คณะ": "ครุศาสตร์",
+            "สาขา": "การสอนภาษาจีน"
+        }
+        
+        # --- แรงบันดาลใจและเป้าหมาย ---
+        self.passion = "วัฒนธรรมจีน (ความสบายที่แฝงด้วยความงดงาม)"
+        self.dream = "เปิดโรงเรียนสอนภาษาจีนเป็นของตัวเอง"
+        self.travel_goal = "พาครอบครัวไปเที่ยวต่างประเทศ"
+
+        # --- งานปัจจุบัน (Teaching) ---
+        self.current_job = "Tutor ภาษาจีน (ตัวต่อตัว & กลุ่ม)"
+        self.student_age_range = "3 - 15 ปี"
+
+        # --- ไลฟ์สไตล์และความชอบ ---
+        self.favorite_food = "ก๋วยเตี๋ยวน้ำตกต้มยำ วุ้นเส้นหมู"
+        self.favorite_drink = "ช็อกโกแลตมิ้นต์ (Choc-Mint)"
+        self.preferred_vibe = "เที่ยวกลางคืน (เพราะอากาศไม่ร้อน)"
+
+    def dislike_list(self):
+        """ สิ่งที่ไม่ชอบ / Red Flags """
+        dislikes = [
+            "วิชาคำนวณ (คณิตศาสตร์, ฟิสิกส์)",
+            "คนเอาแต่ใจ",
+            "คนใช้เงินไม่เป็น"
+        ]
+        return dislikes
+
+    def introduce(self):
+        """ ฟังก์ชันแนะนำตัว """
+        print(f"สวัสดีครับ ผมชื่อ {self.name} รหัส {self.student_id}")
+        print(f"กำลังศึกษาที่ {self.education['สถาบัน']} {self.education['สาขา']}")
+        print(f"เป้าหมายสูงสุด: {self.dream}")
+        print(f"คติประจำใจ: เรียนรู้ความงามของภาษาจีนผ่านความสบายและเรียบง่าย")
+
+# --- เริ่มรันโปรแกรมจำลอง ---
+me = PluemProfile()
+me.introduce()
+
+print("\n--- My Favorite Menu ---")
+print(f"Food: {me.favorite_food}")
+print(f"Drink: {me.favorite_drink}")
+
+print("\n--- What I Dislike ---")
+for item in me.dislike_list():
+    print(f"- {item}")
